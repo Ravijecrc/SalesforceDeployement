@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Initial_Fees_Check_Based_On_Course_Opted</fullName>
+    <active>false</active>
+    <description>If Course opted is Salesforce Admin || Salesforce Developer || Big Data Then intial Fees Can Be Anything Otherwise Intial Fees Can&apos;t Be less then 5000</description>
+    <errorConditionFormula>IF( ISPICKVAL( Course_Opted__c ,&apos;Salesforce Admin&apos;) 
+           || 
+     
+     ISPICKVAL( Course_Opted__c ,&apos;Salesforce Development&apos;) 
+           ||
+     ISPICKVAL( Course_Opted__c ,&apos;C++&apos;)
+    ,false,IF( Initial_Fees__c  &lt;= 5000,True,false)
+)</errorConditionFormula>
+    <errorMessage>Initial  Fees Can&apos;t be less than 5000  for other courses rather than SF Admin or SF Development
+Or Bigdata</errorMessage>
+</ValidationRule>

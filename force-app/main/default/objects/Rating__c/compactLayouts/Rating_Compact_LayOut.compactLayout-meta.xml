@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Rating_Compact_LayOut</fullName>
+    <fields>Rating_Date__c</fields>
+    <fields>Rating_For__c</fields>
+    <fields>Name</fields>
+    <fields>Student_Name_On_Rating__c</fields>
+    <label>Rating Compact LayOut</label>
+</CompactLayout>

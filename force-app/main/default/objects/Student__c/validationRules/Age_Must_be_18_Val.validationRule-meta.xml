@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Age_Must_be_18_Val</fullName>
+    <active>false</active>
+    <errorConditionFormula>TODAY() &lt;  ADDMONTHS( Birth_Date__c ,286)</errorConditionFormula>
+    <errorMessage>Age must be 18</errorMessage>
+</ValidationRule>

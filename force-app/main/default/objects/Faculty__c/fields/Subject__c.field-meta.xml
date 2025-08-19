@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Subject__c</fullName>
+    <label>Subject</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>C</fullName>
+                <default>false</default>
+                <label>C</label>
+            </value>
+            <value>
+                <fullName>C++</fullName>
+                <default>false</default>
+                <label>C++</label>
+            </value>
+            <value>
+                <fullName>C SHARP</fullName>
+                <default>false</default>
+                <label>C SHARP</label>
+            </value>
+            <value>
+                <fullName>DSA</fullName>
+                <default>false</default>
+                <label>DSA</label>
+            </value>
+            <value>
+                <fullName>JAVA</fullName>
+                <default>false</default>
+                <label>JAVA</label>
+            </value>
+            <value>
+                <fullName>LINUX</fullName>
+                <default>false</default>
+                <label>LINUX</label>
+            </value>
+            <value>
+                <fullName>PHP</fullName>
+                <default>false</default>
+                <label>PHP</label>
+            </value>
+            <value>
+                <fullName>SALESFORCE ADMIN</fullName>
+                <default>false</default>
+                <label>SALESFORCE ADMIN</label>
+            </value>
+            <value>
+                <fullName>SALESFORCE DEVELOPMENT</fullName>
+                <default>false</default>
+                <label>SALESFORCE DEVELOPMENT</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>
